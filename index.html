@@ -400,6 +400,30 @@
             border-radius: 1.2rem;
             background: linear-gradient(135deg, var(--fv-canvas), var(--fv-paper));
         }
+        .about-photo {
+            position: relative;
+            isolation: isolate;
+        }
+        .about-photo::before {
+            position: absolute;
+            z-index: -1;
+            inset: 0.75rem -0.55rem -0.55rem 0.75rem;
+            border: 1px solid var(--fv-copper-soft);
+            border-radius: 1rem;
+            content: "";
+            pointer-events: none;
+        }
+        .about-photo img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            border: 1px solid var(--fv-line);
+            border-radius: 1rem;
+            box-shadow: 0 18px 40px rgba(22, 53, 91, 0.12);
+            filter: contrast(1.03) saturate(0.92) brightness(0.99);
+            object-fit: cover;
+            object-position: center 20%;
+        }
         .about-panel h2 {
             margin-bottom: 1rem;
             color: var(--fv-navy);
@@ -669,10 +693,19 @@
     <section class="section-space about-section" id="sobre-mi">
         <div class="container">
             <div class="about-panel">
-                <div class="section-label">Sobre mí</div>
-                <h2>Desarrollo directo, cercano y práctico.</h2>
-                <p>Soy <span class="about-name">Marcus Vinicio Mora Salas</span>, desarrollador full-stack independiente en Costa Rica, especializado en sistemas operativos y soluciones web a medida.</p>
-                <p>Al trabajar conmigo, tienes trato directo con el desarrollador, sin intermediarios ni costos inflados de agencia. Acompaño cada proyecto con soporte cercano y una evolución continua del sistema, tomando en cuenta cómo se usa en la operación real.</p>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-5">
+                        <div class="section-label">Sobre mí</div>
+                        <h2>Desarrollo directo, cercano y práctico.</h2>
+                        <p>Soy <span class="about-name">Marcus Vinicio Mora Salas</span>, desarrollador full-stack independiente en Costa Rica, especializado en sistemas operativos y soluciones web a medida.</p>
+                        <p>Al trabajar conmigo, tienes trato directo con el desarrollador, sin intermediarios ni costos inflados de agencia. Acompaño cada proyecto con soporte cercano y una evolución continua del sistema, tomando en cuenta cómo se usa en la operación real.</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="about-photo">
+                            <img src="assets/img/me.jpeg" alt="Marcus Vinicio Mora Salas, desarrollador independiente de Ferroveta" loading="lazy">
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
