@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Ferroveta 26 Fe">
+  <rect x="6" y="6" width="116" height="116" rx="22" fill="#16355B" stroke="#D95D1E" stroke-width="10"/>
+  <text x="19" y="42" fill="#FFA97A" font-family="'Plus Jakarta Sans', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.02em">26</text>
+  <text x="27" y="96" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="58" font-weight="800" letter-spacing="-0.03em">Fe</text>
+</svg>

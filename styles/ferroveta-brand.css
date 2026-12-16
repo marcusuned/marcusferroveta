@@ -1,0 +1,96 @@
+/* ==========================================================================
+   FERROVETA — Sistema de Diseño Oficial (Unificado con Redes Sociales)
+   ========================================================================== */
+:root {
+  /* Paleta Institucional (idéntica a redes sociales) */
+  --fv-navy: #16355b;
+  --fv-steel: #1e3a5f;
+  --fv-steel-dark: #10243d;
+  --fv-copper: #d95d1e;
+  --fv-copper-hover: #b84b14;
+  --fv-copper-soft: #ffa97a;
+  --fv-ink: #0f172a;
+  --fv-muted: #596579;
+  --fv-canvas: #f4f6f8;
+  --fv-paper: #ffffff;
+  --fv-line: #e2e8ef;
+  --fv-grid-line: rgba(255, 255, 255, 0.06);
+
+  /* Tipografía sin serifas */
+  --fv-font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fv-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Proporciones estándar */
+  --fv-header-height: 76px;
+  --fv-logo-header-height: 46px;
+  --fv-logo-footer-height: 58px;
+}
+
+body {
+  font-family: var(--fv-font-body);
+  color: var(--fv-ink);
+  background-color: var(--fv-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.fv-heading {
+  font-family: var(--fv-font-heading);
+  color: var(--fv-ink);
+}
+
+/* Fondo técnico tipo plano de ingeniería (como en redes sociales) */
+.fv-blueprint-bg {
+  background-color: var(--fv-navy);
+  background-image:
+    linear-gradient(to right, var(--fv-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--fv-grid-line) 1px, transparent 1px);
+  background-size: 36px 36px;
+  color: #ffffff;
+}
+
+/* Header y Footer unificados */
+.fv-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--fv-header-height);
+  padding: 0.75rem 1.5rem;
+  background-color: var(--fv-paper);
+  border-bottom: 1px solid var(--fv-line);
+}
+
+.fv-header--dark {
+  background-color: var(--fv-navy);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.fv-brand-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.fv-brand-link--header img,
+.fv-brand-link--header svg {
+  height: var(--fv-logo-header-height);
+  width: auto;
+  display: block;
+}
+
+.fv-brand-link--footer img,
+.fv-brand-link--footer svg {
+  height: var(--fv-logo-footer-height);
+  width: auto;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --fv-logo-header-height: 38px;
+  }
+}

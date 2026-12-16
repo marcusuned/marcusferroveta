@@ -3,71 +3,61 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#17212B">
+    <meta name="theme-color" content="#16355B">
     <meta name="description" content="Ferroveta desarrolla software web a medida. Conoce TerraCore, una plataforma de gestión operativa para tajos, canteras y plantas de agregados.">
-    <link rel="icon" href="assets/brand/svg/favicon.svg" type="image/svg+xml">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/png/favicon-32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/png/favicon-16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/png/apple-touch-icon-180.png">
-    <link rel="shortcut icon" href="assets/brand/png/favicon.ico">
+    <meta property="og:image" content="https://ferroveta.com/assets/favicons/og-image.png">
+    <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicons/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="assets/favicons/site.webmanifest">
+    <link rel="shortcut icon" href="assets/favicons/favicon.ico">
     <link rel="canonical" href="https://ferroveta.com/">
     <title>Ferroveta | Software para operaciones en movimiento</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-    <link href="tokens_y_guia/ferroveta-brand.css" rel="stylesheet">
+    <link href="styles/ferroveta-brand.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <style>
-        :root {
-            --steel: var(--fv-steel);
-            --steel-dark: var(--fv-steel-dark);
-            --ink: var(--fv-ink);
-            --muted: var(--fv-muted);
-            --canvas: var(--fv-canvas);
-            --paper: var(--fv-paper);
-            --copper: var(--fv-copper);
-            --line: var(--fv-line);
-            --soft-blue: var(--fv-soft-blue);
-            --font-heading: var(--fv-font-heading);
-            --font-body: var(--fv-font-body);
-        }
         html {
             scroll-behavior: smooth;
             scroll-padding-top: 5.5rem;
         }
         body {
-            background: var(--canvas);
-            color: var(--ink);
-            font-family: var(--font-body);
+            background: var(--fv-canvas);
+            color: var(--fv-ink);
+            font-family: var(--fv-font-body);
             line-height: 1.65;
         }
         h1, h2, h3 {
-            font-family: var(--font-heading);
+            font-family: var(--fv-font-heading);
             letter-spacing: -0.035em;
         }
         a {
-            color: var(--steel);
+            color: var(--fv-navy);
         }
         a:focus-visible,
         button:focus-visible {
-            outline: 3px solid var(--copper);
+            outline: 3px solid var(--fv-copper);
             outline-offset: 3px;
         }
         .site-nav {
-            min-height: 72px;
+            min-height: var(--fv-header-height);
             padding: 0.75rem 0;
-            background: rgba(255, 255, 255, 0.96);
-            border-bottom: 1px solid rgba(30, 58, 95, 0.09);
+            background: var(--fv-paper);
+            border-bottom: 1px solid var(--fv-line);
             backdrop-filter: blur(14px);
         }
         .nav-link {
-            color: #34445a;
+            color: var(--fv-muted);
             font-size: 0.93rem;
             font-weight: 600;
         }
         .nav-link:hover,
         .nav-link:focus {
-            color: var(--copper);
+            color: var(--fv-copper);
         }
         .btn {
             border-radius: 0.7rem;
@@ -79,25 +69,25 @@
             transform: translateY(-1px);
         }
         .btn-copper {
-            border-color: var(--copper);
-            background: var(--copper);
-            color: var(--paper);
+            border-color: var(--fv-copper);
+            background: var(--fv-copper);
+            color: var(--fv-paper);
         }
         .btn-copper:hover,
         .btn-copper:focus {
             border-color: var(--fv-copper-hover);
             background: var(--fv-copper-hover);
-            color: var(--paper);
+            color: var(--fv-paper);
         }
         .btn-outline-steel {
-            border: 1px solid #b9c6d4;
-            color: var(--steel);
+            border: 1px solid var(--fv-line);
+            color: var(--fv-navy);
         }
         .btn-outline-steel:hover,
         .btn-outline-steel:focus {
-            border-color: var(--steel);
-            background: var(--steel);
-            color: var(--paper);
+            border-color: var(--fv-navy);
+            background: var(--fv-navy);
+            color: var(--fv-paper);
         }
         .hero {
             position: relative;
@@ -105,7 +95,7 @@
             padding: 8.5rem 0 5.5rem;
             background:
                     radial-gradient(ellipse at 87% 22%, rgba(217, 93, 30, 0.10), transparent 28rem),
-                    linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
+                    linear-gradient(135deg, var(--fv-paper) 0%, var(--fv-canvas) 100%);
         }
         .hero::after {
             position: absolute;
@@ -113,7 +103,7 @@
             bottom: -16rem;
             width: 32rem;
             height: 32rem;
-            border: 1px solid rgba(30, 58, 95, 0.08);
+            border: 1px solid rgba(22, 53, 91, 0.08);
             border-radius: 50%;
             content: "";
             pointer-events: none;
@@ -123,7 +113,7 @@
             align-items: center;
             gap: 0.55rem;
             margin-bottom: 1.2rem;
-            color: var(--steel);
+            color: var(--fv-navy);
             font-size: 0.78rem;
             font-weight: 800;
             letter-spacing: 0.12em;
@@ -132,13 +122,13 @@
         .eyebrow::before {
             width: 1.7rem;
             height: 2px;
-            background: var(--copper);
+            background: var(--fv-copper);
             content: "";
         }
         .hero h1 {
             max-width: 760px;
             margin-bottom: 1.35rem;
-            color: var(--steel-dark);
+            color: var(--fv-navy);
             font-size: clamp(2.5rem, 5.4vw, 4.65rem);
             font-weight: 800;
             line-height: 1.08;
@@ -146,7 +136,7 @@
         .hero-copy {
             max-width: 650px;
             margin-bottom: 1.9rem;
-            color: var(--muted);
+            color: var(--fv-muted);
             font-size: clamp(1.05rem, 1.7vw, 1.2rem);
         }
         .hero-note {
@@ -154,12 +144,12 @@
             align-items: center;
             gap: 0.6rem;
             margin-top: 1.35rem;
-            color: #526174;
+            color: var(--fv-muted);
             font-size: 0.88rem;
         }
         .hero-note svg {
             flex: 0 0 auto;
-            color: var(--copper);
+            color: var(--fv-copper);
         }
         .hero-visual {
             position: relative;
@@ -170,7 +160,7 @@
             border: 1px solid rgba(255, 255, 255, 0.8);
             border-radius: 1.25rem;
             background: rgba(255, 255, 255, 0.83);
-            box-shadow: 0 24px 70px rgba(20, 42, 69, 0.12);
+            box-shadow: 0 24px 70px rgba(22, 53, 91, 0.12);
             transform: rotate(1.5deg);
         }
         .visual-header {
@@ -178,11 +168,11 @@
             align-items: center;
             justify-content: space-between;
             padding-bottom: 1rem;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--fv-line);
         }
         .visual-title {
-            color: var(--steel-dark);
-            font-family: var(--font-heading);
+            color: var(--fv-navy);
+            font-family: var(--fv-font-heading);
             font-size: 0.95rem;
             font-weight: 800;
         }
@@ -222,21 +212,21 @@
             flex: 0 0 auto;
             place-items: center;
             border-radius: 0.75rem;
-            background: var(--soft-blue);
-            color: var(--steel);
+            background: var(--fv-canvas);
+            color: var(--fv-navy);
         }
         .visual-row:nth-of-type(3) .visual-icon {
-            background: #fff1e9;
-            color: var(--copper);
+            background: rgba(217, 93, 30, 0.08);
+            color: var(--fv-copper);
         }
         .visual-row strong {
             display: block;
-            color: var(--ink);
+            color: var(--fv-ink);
             font-size: 0.86rem;
         }
         .visual-row span {
             display: block;
-            color: #718096;
+            color: var(--fv-muted);
             font-size: 0.75rem;
         }
         .section-space {
@@ -249,18 +239,18 @@
         }
         .section-heading h2 {
             margin-bottom: 0.85rem;
-            color: var(--steel-dark);
+            color: var(--fv-navy);
             font-size: clamp(2rem, 3.6vw, 3rem);
             font-weight: 800;
         }
         .section-heading p {
             margin: 0;
-            color: var(--muted);
+            color: var(--fv-muted);
             font-size: 1.05rem;
         }
         .section-label {
             margin-bottom: 0.75rem;
-            color: var(--copper);
+            color: var(--fv-copper);
             font-size: 0.77rem;
             font-weight: 800;
             letter-spacing: 0.13em;
@@ -269,14 +259,14 @@
         .feature-card {
             height: 100%;
             padding: 1.55rem;
-            border: 1px solid var(--line);
+            border: 1px solid var(--fv-line);
             border-radius: 1rem;
-            background: var(--paper);
-            box-shadow: 0 5px 18px rgba(20, 42, 69, 0.035);
+            background: var(--fv-paper);
+            box-shadow: 0 5px 18px rgba(22, 53, 91, 0.035);
             transition: transform 180ms ease, box-shadow 180ms ease;
         }
         .feature-card:hover {
-            box-shadow: 0 16px 34px rgba(20, 42, 69, 0.09);
+            box-shadow: 0 16px 34px rgba(22, 53, 91, 0.09);
             transform: translateY(-3px);
         }
         .feature-icon {
@@ -286,23 +276,23 @@
             margin-bottom: 1.2rem;
             place-items: center;
             border-radius: 0.85rem;
-            background: var(--soft-blue);
-            color: var(--steel);
+            background: var(--fv-canvas);
+            color: var(--fv-navy);
         }
         .feature-card:nth-child(even) .feature-icon {
-            background: #fff1e9;
-            color: var(--copper);
+            background: rgba(217, 93, 30, 0.08);
+            color: var(--fv-copper);
         }
         .feature-card h3 {
             margin-bottom: 0.5rem;
-            color: var(--steel-dark);
+            color: var(--fv-navy);
             font-size: 1.05rem;
             font-weight: 700;
             letter-spacing: -0.02em;
         }
         .feature-card p {
             margin: 0;
-            color: var(--muted);
+            color: var(--fv-muted);
             font-size: 0.92rem;
         }
         .founder-callout {
@@ -311,8 +301,8 @@
             margin-top: 3rem;
             padding: clamp(1.6rem, 4vw, 2.7rem);
             border-radius: 1.15rem;
-            background: var(--steel);
-            color: var(--paper);
+            background: var(--fv-navy);
+            color: var(--fv-paper);
         }
         .founder-callout::after {
             position: absolute;
@@ -336,7 +326,7 @@
         .founder-callout p {
             max-width: 700px;
             margin: 0;
-            color: #d9e3ed;
+            color: var(--fv-paper);
         }
         .founder-callout .btn {
             position: relative;
@@ -344,16 +334,16 @@
             white-space: nowrap;
         }
         .portfolio-section {
-            background: #eaf0f5;
+            background: var(--fv-canvas);
         }
         .project-card {
             display: flex;
             height: 100%;
             flex-direction: column;
             padding: 1.8rem;
-            border: 1px solid rgba(30, 58, 95, 0.1);
+            border: 1px solid rgba(22, 53, 91, 0.1);
             border-radius: 1rem;
-            background: var(--paper);
+            background: var(--fv-paper);
         }
         .project-topline {
             display: flex;
@@ -364,21 +354,21 @@
         }
         .project-tag {
             border-radius: 99px;
-            background: var(--soft-blue);
-            color: var(--steel);
+            background: var(--fv-canvas);
+            color: var(--fv-navy);
             font-size: 0.72rem;
             font-weight: 700;
             padding: 0.35rem 0.7rem;
         }
         .project-card h3 {
             margin-bottom: 0.7rem;
-            color: var(--steel-dark);
+            color: var(--fv-navy);
             font-size: 1.35rem;
             font-weight: 800;
         }
         .project-card p {
             margin-bottom: 1.3rem;
-            color: var(--muted);
+            color: var(--fv-muted);
         }
         .project-link {
             display: inline-flex;
@@ -390,7 +380,7 @@
             text-decoration: none;
         }
         .project-link:hover {
-            color: var(--copper);
+            color: var(--fv-copper);
         }
         .project-icon {
             display: grid;
@@ -398,57 +388,57 @@
             height: 3.3rem;
             place-items: center;
             border-radius: 0.9rem;
-            background: #fff1e9;
-            color: var(--copper);
+            background: rgba(217, 93, 30, 0.08);
+            color: var(--fv-copper);
         }
         .about-section {
-            background: var(--paper);
+            background: var(--fv-paper);
         }
         .about-panel {
             padding: clamp(1.7rem, 5vw, 3rem);
-            border: 1px solid var(--line);
+            border: 1px solid var(--fv-line);
             border-radius: 1.2rem;
-            background: linear-gradient(135deg, #f8fafc, #fff);
+            background: linear-gradient(135deg, var(--fv-canvas), var(--fv-paper));
         }
         .about-panel h2 {
             margin-bottom: 1rem;
-            color: var(--steel-dark);
+            color: var(--fv-navy);
             font-size: clamp(2rem, 3.4vw, 2.7rem);
             font-weight: 800;
         }
         .about-panel p {
             max-width: 780px;
             margin-bottom: 1rem;
-            color: var(--muted);
+            color: var(--fv-muted);
         }
         .about-panel p:last-child {
             margin-bottom: 0;
         }
         .about-name {
-            color: var(--ink);
+            color: var(--fv-ink);
             font-weight: 700;
         }
         .contact-strip {
             padding: 3.5rem 0;
-            background: #f0f3f6;
+            background: var(--fv-canvas);
         }
         .contact-strip h2 {
             margin-bottom: 0.45rem;
-            color: var(--steel-dark);
+            color: var(--fv-navy);
             font-size: clamp(1.6rem, 3vw, 2.2rem);
             font-weight: 800;
         }
         .contact-strip p {
             margin: 0;
-            color: var(--muted);
+            color: var(--fv-muted);
         }
         footer {
             padding: 2rem 0 1.4rem;
-            background: #142a45;
-            color: #d7e0e9;
+            background: var(--fv-navy);
+            color: var(--fv-paper);
         }
         .footer-link {
-            color: #e5edf5;
+            color: var(--fv-paper);
             font-size: 0.9rem;
             text-decoration: none;
         }
@@ -459,7 +449,7 @@
             margin-top: 1.35rem;
             padding-top: 1.15rem;
             border-top: 1px solid rgba(255, 255, 255, 0.15);
-            color: #afbdcb;
+            color: var(--fv-copper-soft);
             font-size: 0.8rem;
         }
         @media (max-width: 991.98px) {
@@ -502,8 +492,8 @@
 <header>
     <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navegación principal">
         <div class="container">
-            <a class="navbar-brand d-inline-flex align-items-center" href="#inicio" aria-label="Ferroveta, inicio">
-                <img class="fv-header__logo" src="logos/ferroveta_26fe_claro.svg" alt="Emblema Ferroveta 26Fe" width="512" height="512">
+            <a class="navbar-brand fv-brand-link fv-brand-link--header" href="#inicio" aria-label="Ferroveta, inicio">
+                <img src="assets/logos/ferroveta-logo-horizontal-claro.svg" alt="Ferroveta — Software a medida" width="420" height="96">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir navegación">
                 <span class="navbar-toggler-icon"></span>
@@ -708,8 +698,8 @@
     <div class="container">
         <div class="row align-items-center gy-3">
             <div class="col-md">
-                <a class="footer-brand" href="#inicio" aria-label="Ferroveta, inicio">
-                    <img class="fv-footer__logo" src="logos/ferroveta_26fe_oscuro.svg" alt="Emblema Ferroveta 26Fe" width="512" height="512">
+                <a class="footer-brand fv-brand-link fv-brand-link--footer" href="#inicio" aria-label="Ferroveta, inicio">
+                    <img src="assets/logos/ferroveta-logo-horizontal-oscuro.svg" alt="Ferroveta — Software a medida" width="420" height="96">
                 </a>
             </div>
             <div class="col-md-auto d-flex flex-column flex-sm-row gap-3">
