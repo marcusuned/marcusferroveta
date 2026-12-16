@@ -1,0 +1,29 @@
+/* Ferroveta - Web Brand Kit Tokens */
+:root {
+  --fv-steel: #1e3a5f;
+  --fv-steel-dark: #142a45;
+  --fv-ink: #0f172a;
+  --fv-muted: #596579;
+  --fv-canvas: #f4f6f8;
+  --fv-paper: #ffffff;
+  --fv-copper: #d95d1e;
+  --fv-copper-hover: #b94b16;
+  --fv-copper-soft: #ffb184;
+  --fv-line: #e2e8ef;
+  --fv-soft-blue: #eaf0f6;
+
+  --fv-font-heading: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --fv-font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.fv-header__logo {
+  display: block;
+  width: auto;
+  height: 44px;
+}
+
+.fv-footer__logo {
+  display: block;
+  width: auto;
+  height: 72px;
+}
