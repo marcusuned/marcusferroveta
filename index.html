@@ -53,6 +53,8 @@
             outline-offset: 3px;
         }
         .site-nav {
+            min-height: 72px;
+            padding: 0.75rem 0;
             background: rgba(255, 255, 255, 0.96);
             border-bottom: 1px solid rgba(30, 58, 95, 0.09);
             backdrop-filter: blur(14px);
@@ -60,7 +62,10 @@
         .site-logo-image {
             display: block;
             width: auto;
-            height: 52px;
+            height: 46px;
+        }
+        .footer-brand .site-logo-image {
+            height: 76px;
         }
         .nav-link {
             color: #34445a;
@@ -449,9 +454,6 @@
             background: #142a45;
             color: #d7e0e9;
         }
-        .footer-brand .site-logo-image {
-            height: 48px;
-        }
         .footer-link {
             color: #e5edf5;
             font-size: 0.9rem;
@@ -476,6 +478,11 @@
             }
             .hero-visual {
                 margin-top: 3rem;
+            }
+        }
+        @media (max-width: 767.98px) {
+            .site-nav .site-logo-image {
+                height: 38px;
             }
         }
         @media (max-width: 575.98px) {
@@ -507,7 +514,7 @@
 <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navegación principal">
     <div class="container">
         <a class="navbar-brand d-inline-flex align-items-center" href="#inicio" aria-label="Ferroveta, inicio">
-            <img class="site-logo-image" src="assets/brand/svg/horizontal-claro.svg" alt="Ferroveta 26 — Software para la industria" width="1200" height="400">
+            <img class="site-logo-image" src="assets/brand/svg/horizontal-claro-sin-frase.svg" alt="Ferroveta 26" width="915" height="275">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir navegación">
             <span class="navbar-toggler-icon"></span>
@@ -712,7 +719,7 @@
         <div class="row align-items-center gy-3">
             <div class="col-md">
                 <a class="footer-brand" href="#inicio" aria-label="Ferroveta, inicio">
-                    <img class="site-logo-image" src="assets/brand/svg/horizontal-blanco-transparente.svg" alt="Ferroveta 26 — Software para la industria" width="1200" height="400">
+                    <img class="site-logo-image" src="assets/brand/svg/horizontal-blanco-transparente.svg" alt="Ferroveta 26 — Software para la industria" width="935" height="275">
                 </a>
             </div>
             <div class="col-md-auto d-flex flex-column flex-sm-row gap-3">
