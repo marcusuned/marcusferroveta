@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#1e3a5f">
     <meta name="description" content="Ferroveta desarrolla software web a medida. Conoce TerraCore, una plataforma de gestión operativa para tajos, canteras y plantas de agregados.">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='5' fill='%231e3a5f' stroke='%23d95d1e' stroke-width='2'/%3E%3Ctext x='4' y='8.5' fill='%23ffb184' font-family='sans-serif' font-size='6' font-weight='700'%3E26%3C/text%3E%3Ctext x='14' y='21' fill='%23ffffff' font-family='sans-serif' font-size='12' font-weight='800' text-anchor='middle'%3EFe%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
     <link rel="canonical" href="https://ferroveta.com/">
     <title>Ferroveta | Software para operaciones en movimiento</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,6 +57,10 @@
             color: var(--steel);
             font-size: 1.3rem;
             font-weight: 800;
+        }
+        .navbar-brand img {
+            width: 150px;
+            height: auto;
         }
         .nav-link {
             color: #34445a;
@@ -452,6 +456,10 @@
             font-weight: 800;
             text-decoration: none;
         }
+        .footer-brand img {
+            width: 180px;
+            height: auto;
+        }
         .footer-link {
             color: #e5edf5;
             font-size: 0.9rem;
@@ -507,11 +515,7 @@
 <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navegación principal">
     <div class="container">
         <a class="navbar-brand d-inline-flex align-items-center" href="#inicio" aria-label="Ferroveta, inicio">
-            <svg width="32" height="32" viewBox="0 0 28 28" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="margin-right: 0.55rem; flex-shrink: 0;">
-                <rect x="1" y="1" width="26" height="26" rx="5" fill="#1e3a5f" stroke="#d95d1e" stroke-width="2"/>
-                <text x="4" y="8.5" fill="#ffb184" font-family="'Plus Jakarta Sans', sans-serif" font-size="6" font-weight="700">26</text>
-                <text x="14" y="21" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" text-anchor="middle">Fe</text>
-            </svg>Ferroveta
+            <img src="assets/brand/ferroveta-horizontal-light.svg" alt="Ferroveta" width="1200" height="400">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir navegación">
             <span class="navbar-toggler-icon"></span>
@@ -542,7 +546,10 @@
                             <svg class="ms-2" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </a>
                         <a class="btn btn-outline-steel" href="mailto:marcusmora@ferroveta.com">Contactar por correo</a>
-                        <a class="btn btn-outline-steel" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                        <a class="btn btn-outline-steel" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">
+                            <svg class="me-2" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.2-1.36A10 10 0 1 0 12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 7.5c.3-.7.6-.7.9-.7h.6c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.9 1.3 1.7 2.2 2.2.3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-2 .6-1.1-.2-2.5-.9-3.8-2.1-1.1-1-2-2.4-2.2-3.5-.2-1 .1-1.8.4-2.5Z" fill="currentColor"/></svg>
+                            WhatsApp
+                        </a>
                     </div>
                     <div class="hero-note">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s8-4 8-11V5l-8-3-8 3v5c0 7 8 11 8 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -699,7 +706,10 @@
                 </div>
                 <div class="col-lg-auto d-flex flex-column flex-sm-row gap-3">
                     <a class="btn btn-copper" href="mailto:marcusmora@ferroveta.com">Escribir a Marcus</a>
-                    <a class="btn btn-outline-steel" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    <a class="btn btn-outline-steel" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">
+                        <svg class="me-2" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.2-1.36A10 10 0 1 0 12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 7.5c.3-.7.6-.7.9-.7h.6c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.9 1.3 1.7 2.2 2.2.3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-2 .6-1.1-.2-2.5-.9-3.8-2.1-1.1-1-2-2.4-2.2-3.5-.2-1 .1-1.8.4-2.5Z" fill="currentColor"/></svg>
+                        WhatsApp
+                    </a>
                 </div>
             </div>
         </div>
@@ -709,18 +719,17 @@
     <div class="container">
         <div class="row align-items-center gy-3">
             <div class="col-md">
-                <a class="footer-brand" href="#inicio">
-                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="margin-right: 0.55rem; vertical-align: -0.35rem;">
-                        <rect x="1" y="1" width="26" height="26" rx="5" fill="#142a45" stroke="#ffb184" stroke-width="2"/>
-                        <text x="4" y="8.5" fill="#ffb184" font-family="'Plus Jakarta Sans', sans-serif" font-size="6" font-weight="700">26</text>
-                        <text x="14" y="21" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" text-anchor="middle">Fe</text>
-                    </svg>Ferroveta
+                <a class="footer-brand" href="#inicio" aria-label="Ferroveta, inicio">
+                    <img src="assets/brand/ferroveta-horizontal-dark.svg" alt="Ferroveta" width="1200" height="400">
                 </a>
             </div>
             <div class="col-md-auto d-flex flex-column flex-sm-row gap-3">
                 <a class="footer-link" href="mailto:marcusmora@ferroveta.com">marcusmora@ferroveta.com</a>
                 <a class="footer-link" href="https://app.terracore.ferroveta.com" target="_blank" rel="noopener noreferrer">TerraCore</a>
-                <a class="footer-link" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="footer-link" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">
+                    <svg class="me-1" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.2-1.36A10 10 0 1 0 12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 7.5c.3-.7.6-.7.9-.7h.6c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.9 1.3 1.7 2.2 2.2.3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-2 .6-1.1-.2-2.5-.9-3.8-2.1-1.1-1-2-2.4-2.2-3.5-.2-1 .1-1.8.4-2.5Z" fill="currentColor"/></svg>
+                    WhatsApp
+                </a>
             </div>
         </div>
         <div class="footer-note">Los servicios profesionales son prestados por Marcus Vinicio Mora Salas.</div>
