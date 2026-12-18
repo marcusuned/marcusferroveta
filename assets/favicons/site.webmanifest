@@ -1,7 +1,7 @@
 {
-  "name": "Ferroveta — Software a Medida",
+  "name": "Ferroveta: software a medida",
   "short_name": "Ferroveta",
-  "description": "Tecnología enfocada en el sector industrial y operativo — TerraCore & Software Web a Medida.",
+  "description": "Software para tajos, canteras y empresas operativas: TerraCore y desarrollo web a medida",
   "icons": [
     {
       "src": "./assets/favicons/android-chrome-192x192.png",
