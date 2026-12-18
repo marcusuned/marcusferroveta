@@ -1,10 +1,15 @@
 <!doctype html>
-<html lang="es-CR">
+<html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#16355B">
-    <meta name="description" content="Ferroveta desarrolla software web a medida. Conoce TerraCore, una plataforma de gestión operativa para tajos, canteras y plantas de agregados.">
+    <meta name="description" content="TerraCore: báscula, despachos, inventario, facturación electrónica y cobro para tajos en Costa Rica, con los plazos de la concesión al día. Mira la demo.">
+    <meta property="og:title" content="TerraCore: software para tajos y canteras | Ferroveta">
+    <meta property="og:description" content="TerraCore: báscula, despachos, inventario, facturación electrónica y cobro para tajos en Costa Rica, con los plazos de la concesión al día. Mira la demo.">
+    <meta property="og:url" content="https://ferroveta.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CR">
     <meta property="og:image" content="https://ferroveta.com/assets/favicons/og-image.png">
     <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
     <link rel="icon" type="image/png" sizes="48x48" href="assets/favicons/favicon-48x48.png">
@@ -14,7 +19,26 @@
     <link rel="manifest" href="assets/favicons/site.webmanifest">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico">
     <link rel="canonical" href="https://ferroveta.com/">
-    <title>Ferroveta | Software para operaciones en movimiento</title>
+    <title>TerraCore: software para tajos y canteras | Ferroveta</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "TerraCore",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "Sistema para tajos, canteras y plantas de agregados: producción e inventario, báscula y despachos, facturación electrónica, cuentas por cobrar y cumplimiento de la concesión.",
+      "url": "https://ferroveta.com/",
+      "inLanguage": "es-CR",
+      "areaServed": "CR",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ferroveta",
+        "url": "https://ferroveta.com/",
+        "founder": { "@type": "Person", "name": "Marcus Vinicio Mora Salas" }
+      }
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -594,8 +618,8 @@
         <div class="container">
             <div class="section-heading">
                 <div class="section-label">Sistema principal · Ferroveta</div>
-                <h2>TerraCore</h2>
-                <p>Una plataforma de gestión operativa para tajos, canteras y plantas de agregados. Conecta el trabajo del patio con la información que necesita la oficina, en un flujo claro y práctico.</p>
+                <h2>Todo tu tajo en un solo sistema: del patio a Hacienda</h2>
+                <p>TerraCore une la operación del tajo con la administración: lo que se produce, se pesa y se despacha se factura, se cobra y queda registrado para la concesión, sin volver a digitarlo.</p>
             </div>
             <div class="row g-3 g-lg-4">
                 <div class="col-sm-6 col-lg-3">
@@ -603,8 +627,8 @@
                         <div class="feature-icon" aria-hidden="true">
                             <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 19V5m0 14h16M8 16v-4m4 4V8m4 8v-6m4 6V5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </div>
-                        <h3>Producción diaria por material</h3>
-                        <p>Ordena el registro de producción y consulta lo producido por tipo de material.</p>
+                        <h3>Producción e inventario</h3>
+                        <p>Plan de producción, producción diaria por material, kardex y conteos de patio, con las mermas a la vista.</p>
                     </article>
                 </div>
                 <div class="col-sm-6 col-lg-3">
@@ -612,8 +636,8 @@
                         <div class="feature-icon" aria-hidden="true">
                             <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7zM7 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </div>
-                        <h3>Control de despachos y salidas</h3>
-                        <p>Da seguimiento a despachos y movimientos de material desde la operación.</p>
+                        <h3>Báscula y despachos</h3>
+                        <p>Cada viaje se pesa, se registra en el momento y queda listo para facturar.</p>
                     </article>
                 </div>
                 <div class="col-sm-6 col-lg-3">
@@ -621,20 +645,48 @@
                         <div class="feature-icon" aria-hidden="true">
                             <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M6 4h12v16H6zM9 11h6M9 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </div>
-                        <h3>Trazabilidad de mermas e inventario</h3>
-                        <p>Mantén una visión ordenada de existencias y mermas dentro del flujo operativo.</p>
+                        <h3>Facturación electrónica</h3>
+                        <p>Facturas aceptadas por Hacienda emitidas desde los despachos, y recepción de los comprobantes de tus proveedores.</p>
                     </article>
                 </div>
                 <div class="col-sm-6 col-lg-3">
                     <article class="feature-card">
                         <div class="feature-icon" aria-hidden="true">
-                            <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8m-4-4v4M7 8h4m-4 4h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                            <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M6 4h12v16H6zM9 11h6M9 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </div>
-                        <h3>Acceso en sitio</h3>
-                        <p>Consulta y registra información desde una tablet o computadora en el lugar de trabajo.</p>
+                        <h3>Cuentas por cobrar</h3>
+                        <p>Políticas de crédito, promesas de pago, adelantos y alertas de clientes atrasados.</p>
+                    </article>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 2v4m8-4v4M3 9h18m-13 4h2m4 0h2m-8 4h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3>Concesión al día</h3>
+                        <p>Informe anual a la Dirección de Geología y Minas, impuesto municipal, extracción, mediciones y un calendario de plazos con alertas.</p>
+                    </article>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 19V5m0 14h16M8 16v-4m4 4V8m4 8v-6m4 6V5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>Área comercial</h3>
+                        <p>Catálogo, listas de precios, cotizaciones, reservas de material y metas de venta.</p>
+                    </article>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7zM7 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>Flotilla, territorio y tableros</h3>
+                        <p>Control de vehículos, zonas de venta y tableros con los indicadores del negocio.</p>
                     </article>
                 </div>
             </div>
+            <p class="text-center text-muted mt-4 mb-0">Varias empresas en una misma cuenta, permisos por rol y suscripción en línea.</p>
             <div class="founder-callout">
                 <div class="row align-items-center g-4">
                     <div class="col-lg">
@@ -652,7 +704,7 @@
     <section class="section-space portfolio-section" id="servicios">
         <div class="container">
             <div class="section-heading">
-                <div class="section-label">Proyectos y soluciones</div>
+                <div class="section-label">Servicios</div>
                 <h2>Software hecho para el trabajo diario</h2>
                 <p>Ferroveta es la marca operativa de soluciones digitales desarrolladas para resolver necesidades concretas de cada operación.</p>
             </div>
