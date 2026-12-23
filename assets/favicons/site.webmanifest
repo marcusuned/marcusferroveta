@@ -4,12 +4,12 @@
   "description": "Software para tajos, canteras y empresas operativas: TerraCore y desarrollo web a medida",
   "icons": [
     {
-      "src": "./assets/favicons/android-chrome-192x192.png",
+      "src": "/assets/favicons/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "./assets/favicons/android-chrome-512x512.png",
+      "src": "/assets/favicons/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -18,5 +18,5 @@
   "theme_color": "#16355B",
   "background_color": "#F4F6F8",
   "display": "standalone",
-  "start_url": "./"
+  "start_url": "/"
 }
