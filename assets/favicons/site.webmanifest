@@ -1,7 +1,7 @@
 {
-  "name": "Ferroveta: software a medida",
+  "name": "Ferroveta: control operativo y software a la medida",
   "short_name": "Ferroveta",
-  "description": "Software para tajos, canteras y empresas operativas: TerraCore y desarrollo web a medida",
+  "description": "Software de control operativo y sistemas a la medida para negocios en Costa Rica",
   "icons": [
     {
       "src": "/assets/favicons/android-chrome-192x192.png",

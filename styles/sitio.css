@@ -1,0 +1,1135 @@
+/* ==========================================================================
+   Estilos compartidos por la portada, las páginas de producto y las legales.
+   Los colores y las tipografías de la marca están en ferroveta-brand.css.
+   ========================================================================== */
+:root {
+    /* Cobre un poco más oscuro que el de la marca: así se lee el texto blanco de los botones. */
+    --fv-copper-strong: #c4501a;
+
+    /* Colores que cambian en la página de cada producto. */
+    --deep: var(--fv-navy);
+    --deep-soft: var(--fv-steel-dark);
+    --accent: var(--fv-copper-strong);
+    --accent-hover: var(--fv-copper-hover);
+    --on-accent: var(--fv-paper);
+    --accent-line: var(--fv-copper);
+    --accent-on-dark: var(--fv-copper-soft);
+    --accent-text: var(--fv-copper-hover);
+}
+
+.theme-terracore {
+    --deep: #1b3a4f;
+    --deep-soft: #12293a;
+    --accent: #f2a900;
+    --accent-hover: #ffb703;
+    --on-accent: #1b2832;
+    --accent-line: #f2a900;
+    --accent-on-dark: #ffc94d;
+    --accent-text: #855700;
+}
+
+.theme-forvetra {
+    --deep: #1e293b;
+    --deep-soft: #0d131a;
+    --accent: #b8f838;
+    --accent-hover: #c8fb63;
+    --on-accent: #0d131a;
+    --accent-line: #b8f838;
+    --accent-on-dark: #b8f838;
+    --accent-text: #47700b;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+}
+
+body {
+    background: var(--fv-canvas);
+    color: var(--fv-ink);
+    font-family: var(--fv-font-body);
+    line-height: 1.65;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--fv-font-heading);
+    letter-spacing: -0.028em;
+    text-wrap: balance;
+}
+
+a {
+    color: var(--fv-navy);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--fv-copper);
+    outline-offset: 3px;
+}
+
+.icon {
+    flex: 0 0 auto;
+    width: 1.15rem;
+    height: 1.15rem;
+}
+
+/* ---- Navegación ---------------------------------------------------------- */
+.site-nav {
+    min-height: var(--fv-header-height);
+    padding: 0.75rem 0;
+    background: var(--fv-paper);
+    border-bottom: 1px solid var(--fv-line);
+}
+
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--fv-muted);
+    font-size: 0.93rem;
+    font-weight: 600;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link[aria-current="page"] {
+    color: var(--fv-navy);
+}
+
+.nav-link[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: var(--fv-copper);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.45em;
+}
+
+/* ---- Botones ------------------------------------------------------------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    border-radius: 0.7rem;
+    font-weight: 700;
+    padding: 0.78rem 1.15rem;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.btn-accent {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    border-color: var(--accent-hover);
+    background: var(--accent-hover);
+    color: var(--on-accent);
+}
+
+/* El cobre de Ferroveta, también dentro de las páginas de producto. */
+.btn-copper {
+    border-color: var(--fv-copper-strong);
+    background: var(--fv-copper-strong);
+    color: var(--fv-paper);
+}
+
+.btn-copper:hover,
+.btn-copper:focus {
+    border-color: var(--fv-copper-hover);
+    background: var(--fv-copper-hover);
+    color: var(--fv-paper);
+}
+
+.btn-outline-steel {
+    border: 1px solid #b9c5d2;
+    color: var(--fv-navy);
+}
+
+.btn-outline-steel:hover,
+.btn-outline-steel:focus {
+    border-color: var(--fv-navy);
+    background: var(--fv-navy);
+    color: var(--fv-paper);
+}
+
+.btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.55);
+}
+
+/* ---- Encabezado de cada página ------------------------------------------- */
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: calc(var(--fv-header-height) + 4.5rem) 0 5rem;
+    background-color: var(--deep);
+    color: var(--fv-paper);
+}
+
+/* Papel de plano, como en las redes sociales de Ferroveta. */
+.hero--blueprint,
+.cta-band--blueprint {
+    background-image:
+        radial-gradient(ellipse at 88% 10%, rgba(255, 255, 255, 0.07), transparent 30rem),
+        linear-gradient(to right, var(--fv-grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--fv-grid-line) 1px, transparent 1px);
+    background-size: auto, 36px 36px, 36px 36px;
+}
+
+/* Las mismas fotografías que reciben a la persona en cada app. */
+.hero--photo::before,
+.hero--photo::after {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    content: "";
+}
+
+.theme-terracore .hero--photo::before {
+    background: url("../assets/img/fondo-tajo.webp") center / cover;
+}
+
+.theme-forvetra .hero--photo::before {
+    background: url("../assets/img/fondo-gimnasio.webp") center / cover;
+}
+
+.hero--photo::after {
+    background:
+        linear-gradient(to top, var(--deep-soft), transparent 45%),
+        linear-gradient(90deg, color-mix(in srgb, var(--deep-soft) 94%, transparent) 12%, color-mix(in srgb, var(--deep-soft) 78%, transparent) 50%, color-mix(in srgb, var(--deep-soft) 28%, transparent));
+}
+
+.eyebrow {
+    margin-bottom: 1.1rem;
+    color: var(--accent-on-dark);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.hero h1 {
+    max-width: 17em;
+    margin-bottom: 1.35rem;
+    color: var(--fv-paper);
+    font-size: clamp(2.2rem, 4.6vw, 3.75rem);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-copy {
+    max-width: 36rem;
+    margin-bottom: 1.9rem;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: clamp(1.05rem, 1.6vw, 1.18rem);
+}
+
+.hero-note {
+    margin: 1.35rem 0 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95rem;
+}
+
+.hero-note a {
+    display: inline-block;
+    padding: 0.3rem 0;
+    color: var(--fv-paper);
+    font-weight: 600;
+}
+
+/* Línea de cota: marca en el título lo que se hace a la medida. */
+.cota {
+    display: inline-block;
+    padding-bottom: 0.2em;
+    background:
+        linear-gradient(var(--fv-copper), var(--fv-copper)) left bottom 0.07em / 100% 2px no-repeat,
+        linear-gradient(var(--fv-copper), var(--fv-copper)) left bottom / 2px 0.2em no-repeat,
+        linear-gradient(var(--fv-copper), var(--fv-copper)) right bottom / 2px 0.2em no-repeat;
+    white-space: nowrap;
+}
+
+.product-name {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    font-family: var(--fv-font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+
+.product-name small {
+    display: block;
+    color: rgba(255, 255, 255, 0.78);
+    font-family: var(--fv-font-body);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+/* ---- Capturas ------------------------------------------------------------ */
+.phone {
+    overflow: hidden;
+    border: 0.45rem solid #0a121b;
+    border-radius: 1.75rem;
+    background: #0a121b;
+    box-shadow: 0 1.5rem 3rem rgba(4, 12, 22, 0.35);
+}
+
+.phone img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1.3rem;
+}
+
+.shot {
+    margin: 0;
+}
+
+.shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--fv-line);
+    border-radius: 0.9rem;
+    box-shadow: 0 1rem 2.4rem rgba(16, 36, 61, 0.13);
+}
+
+.shot figcaption,
+.video-frame figcaption {
+    margin-top: 0.8rem;
+    color: var(--fv-muted);
+    font-size: 0.9rem;
+}
+
+.phone-pair {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: clamp(0.9rem, 2.4vw, 1.6rem);
+    margin: 0;
+}
+
+.phone-pair > * {
+    flex: 0 1 15.5rem;
+    margin: 0;
+}
+
+.phone-pair > :nth-child(2) {
+    margin-top: 2.75rem;
+}
+
+.phone-label {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.8rem;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 0.85rem;
+    line-height: 1.35;
+}
+
+.phone-label strong {
+    display: block;
+    color: var(--fv-paper);
+}
+
+/* Los teléfonos de la portada salen por el borde inferior. */
+.hero-phones {
+    margin-bottom: -8rem;
+}
+
+/* Una pantalla de computadora con el teléfono encima. */
+.device-stack {
+    position: relative;
+    padding: 0 0 2.5rem 21%;
+}
+
+.device-stack .shot img {
+    border-color: rgba(255, 255, 255, 0.16);
+    box-shadow: 0 1.5rem 3.5rem rgba(4, 12, 22, 0.45);
+}
+
+.device-stack .phone {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 29%;
+}
+
+/* ---- Secciones ----------------------------------------------------------- */
+.section-space {
+    padding: 5.5rem 0;
+}
+
+.section-paper {
+    background: var(--fv-paper);
+}
+
+.section-heading {
+    max-width: 46rem;
+    margin-bottom: 2.75rem;
+}
+
+.section-heading h2,
+.section-title {
+    margin-bottom: 0.85rem;
+    color: var(--fv-navy);
+    font-size: clamp(1.85rem, 3.3vw, 2.7rem);
+    font-weight: 800;
+    line-height: 1.16;
+}
+
+.theme-terracore .section-heading h2,
+.theme-terracore .section-title {
+    color: #1b3a4f;
+}
+
+.theme-forvetra .section-heading h2,
+.theme-forvetra .section-title {
+    color: #1e293b;
+}
+
+.section-heading p:not(.section-label),
+.section-text {
+    margin: 0;
+    color: var(--fv-muted);
+    font-size: 1.07rem;
+}
+
+.section-label {
+    margin-bottom: 0.7rem;
+    color: var(--accent-text);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+/* Lista de ideas separadas solo por una línea. */
+.ruled {
+    display: grid;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ruled > * {
+    padding-top: 1.15rem;
+    border-top: 2px solid var(--accent-line);
+}
+
+.ruled h3 {
+    margin-bottom: 0.45rem;
+    font-size: 1.16rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.35;
+}
+
+.ruled p {
+    margin: 0;
+    color: var(--fv-muted);
+}
+
+/* ---- Las cuatro preguntas ------------------------------------------------ */
+.board {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.board th,
+.board td {
+    padding: 1.15rem 1.25rem;
+    border-bottom: 1px solid var(--fv-line);
+    text-align: start;
+    vertical-align: top;
+}
+
+.board thead th {
+    border-bottom: 3px solid;
+    color: var(--fv-paper);
+    font-family: var(--fv-font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+.board thead td {
+    border-bottom-color: transparent;
+}
+
+.board .is-terracore {
+    border-bottom-color: #f2a900;
+    background: #1b3a4f;
+}
+
+.board .is-forvetra {
+    border-bottom-color: #b8f838;
+    background: #1e293b;
+}
+
+.board .is-yours {
+    border-bottom-color: var(--fv-copper);
+    background: var(--fv-navy);
+}
+
+.board thead th:nth-child(2) {
+    border-top-left-radius: 0.9rem;
+}
+
+.board thead th:last-child {
+    border-top-right-radius: 0.9rem;
+}
+
+.board-head {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.board tbody th {
+    width: 21%;
+    padding-left: 0;
+    color: var(--fv-navy);
+    font-family: var(--fv-font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.board tbody td {
+    width: 27%;
+    background: var(--fv-paper);
+}
+
+.board tbody td + td {
+    border-left: 1px solid var(--fv-line);
+}
+
+.board-product {
+    display: none;
+}
+
+/* La columna en blanco: el sistema que todavía no existe. */
+.board tbody .board-blank,
+.board-invite {
+    padding: 1.6rem 1.35rem;
+    border: 2px dashed #8fa3ba;
+    border-top: 0;
+    background-color: #e9eef4;
+    background-image:
+        linear-gradient(to right, rgba(22, 53, 91, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 53, 91, 0.07) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.board tbody .board-blank {
+    width: 25%;
+    border-bottom-right-radius: 0.9rem;
+    vertical-align: middle;
+}
+
+.board-invite {
+    display: none;
+    border-top: 2px dashed #8fa3ba;
+    border-radius: 0.9rem;
+}
+
+.blank-title {
+    margin-bottom: 0.6rem;
+    color: var(--fv-navy);
+    font-family: var(--fv-font-heading);
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+/* ---- Tarjetas de producto ------------------------------------------------ */
+.product-card {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--fv-line);
+    border-radius: 1.1rem;
+    background: var(--fv-paper);
+}
+
+.product-top {
+    padding: 1.6rem 1.6rem 0;
+    border-bottom: 4px solid var(--accent-line);
+    background: var(--deep);
+    color: var(--fv-paper);
+}
+
+.product-top .product-name {
+    margin-bottom: 1.35rem;
+}
+
+.product-top h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.product-top .product-shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 0.6rem 0.6rem 0 0;
+    object-fit: cover;
+    object-position: left top;
+}
+
+.product-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 1.5rem 1.6rem 1.6rem;
+}
+
+.product-body p {
+    color: var(--fv-muted);
+}
+
+.product-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1.35rem;
+    margin-top: auto;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    font-weight: 700;
+    text-underline-offset: 0.25em;
+}
+
+.text-link:hover {
+    color: var(--fv-copper-hover);
+}
+
+/* ---- A la medida --------------------------------------------------------- */
+.parts {
+    padding: 1.6rem 1.6rem 0.7rem;
+    border: 1px solid var(--fv-line);
+    border-radius: 1.1rem;
+    background: var(--fv-canvas);
+}
+
+.parts h3 {
+    margin-bottom: 0.25rem;
+    color: var(--fv-navy);
+    font-size: 1.16rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.parts > p {
+    margin-bottom: 1rem;
+    color: var(--fv-muted);
+    font-size: 0.95rem;
+}
+
+.parts ul {
+    display: grid;
+    gap: 0 1.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.parts li {
+    padding: 0.62rem 0;
+    border-top: 1px solid #d5dde6;
+    font-size: 0.98rem;
+}
+
+.steps {
+    display: grid;
+    gap: 1.75rem;
+    margin: 3.5rem 0 0;
+    padding: 0;
+    counter-reset: step;
+    list-style: none;
+}
+
+.steps li {
+    position: relative;
+    padding-left: 3.4rem;
+    counter-increment: step;
+}
+
+.steps li::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    width: 2.35rem;
+    height: 2.35rem;
+    place-items: center;
+    border: 2px solid var(--fv-copper);
+    border-radius: 50%;
+    color: var(--fv-copper-hover);
+    content: counter(step);
+    font-family: var(--fv-font-heading);
+    font-weight: 800;
+}
+
+.steps h3 {
+    margin-bottom: 0.35rem;
+    font-size: 1.08rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.steps p {
+    margin: 0;
+    color: var(--fv-muted);
+}
+
+/* ---- Beneficios con captura ---------------------------------------------- */
+.benefit + .benefit {
+    margin-top: 5rem;
+}
+
+.benefit h3 {
+    margin-bottom: 0.8rem;
+    font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+    font-weight: 800;
+    line-height: 1.22;
+}
+
+.benefit p {
+    color: var(--fv-muted);
+    font-size: 1.04rem;
+}
+
+.benefit p:last-child {
+    margin-bottom: 0;
+}
+
+.benefit .phone-pair .shot img {
+    border-radius: 0.9rem;
+}
+
+/* ---- Video ---------------------------------------------------------------- */
+.video-frame {
+    margin: 0;
+}
+
+.video-frame .ratio {
+    overflow: hidden;
+    border-radius: 1rem;
+    background: var(--fv-steel-dark);
+    box-shadow: 0 1.1rem 2.6rem rgba(16, 36, 61, 0.18);
+}
+
+/* ---- Socio Fundador -------------------------------------------------------- */
+.founder-callout {
+    padding: clamp(1.6rem, 4vw, 2.7rem);
+    border-radius: 1.1rem;
+    background: var(--deep);
+    color: var(--fv-paper);
+}
+
+.founder-callout .section-label {
+    color: var(--accent-on-dark);
+}
+
+.founder-callout h2 {
+    margin-bottom: 0.65rem;
+    color: var(--fv-paper);
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    font-weight: 800;
+}
+
+.founder-callout p {
+    max-width: 44rem;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ---- Para quién ------------------------------------------------------------ */
+.audience-card {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    padding: 1.6rem;
+    border: 1px solid var(--fv-line);
+    border-radius: 1.1rem;
+    background: var(--fv-paper);
+}
+
+.audience-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.audience-card p {
+    color: var(--fv-muted);
+}
+
+.audience-card .text-link {
+    margin-top: auto;
+}
+
+/* ---- Sobre mí --------------------------------------------------------------- */
+.about-photo {
+    max-width: 21rem;
+    margin-inline: auto;
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    filter: grayscale(1) contrast(1.03);
+}
+
+.about-text p {
+    max-width: 38rem;
+    color: var(--fv-muted);
+    font-size: 1.04rem;
+}
+
+.about-name {
+    color: var(--fv-ink);
+    font-weight: 700;
+}
+
+/* ---- Preguntas --------------------------------------------------------------- */
+.faq {
+    border-top: 1px solid #d5dde6;
+}
+
+.faq details {
+    border-bottom: 1px solid #d5dde6;
+}
+
+.faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 1.1rem 0;
+    font-family: var(--fv-font-heading);
+    font-size: 1.08rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    flex: 0 0 auto;
+    width: 0.7rem;
+    height: 0.7rem;
+    margin-right: 0.3rem;
+    border: solid var(--accent-text);
+    border-width: 0 2px 2px 0;
+    content: "";
+    transform: translateY(-0.15rem) rotate(45deg);
+    transition: transform 160ms ease;
+}
+
+.faq details[open] summary::after {
+    transform: translateY(0.15rem) rotate(225deg);
+}
+
+.faq details p {
+    max-width: 42rem;
+    margin: 0;
+    padding-bottom: 1.25rem;
+    color: var(--fv-muted);
+}
+
+/* ---- Cierre -------------------------------------------------------------------- */
+.cta-band {
+    padding: 4.5rem 0;
+    background-color: var(--deep);
+    color: var(--fv-paper);
+}
+
+.cta-band h2 {
+    margin-bottom: 0.6rem;
+    color: var(--fv-paper);
+    font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+    font-weight: 800;
+    line-height: 1.16;
+}
+
+.cta-band p {
+    max-width: 40rem;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 1.07rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+}
+
+/* ---- Pie -------------------------------------------------------------------------- */
+.site-footer {
+    padding: 3.25rem 0 1.5rem;
+    background: var(--fv-steel-dark);
+    color: var(--fv-paper);
+}
+
+.footer-lead {
+    max-width: 20rem;
+    margin: 1rem 0 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.95rem;
+}
+
+.footer-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 1.75rem;
+    margin-bottom: 0.6rem;
+    color: var(--fv-paper);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.footer-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-link {
+    display: inline-block;
+    padding: 0.32rem 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.93rem;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: var(--fv-copper-soft);
+    text-decoration: underline;
+}
+
+.footer-note {
+    margin: 2.2rem 0 0;
+    padding-top: 1.15rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.85rem;
+}
+
+.hero a:focus-visible,
+.cta-band a:focus-visible,
+.founder-callout a:focus-visible,
+.site-footer a:focus-visible {
+    outline-color: var(--fv-paper);
+}
+
+/* ---- Tamaños de pantalla ------------------------------------------------------------ */
+@media (min-width: 768px) {
+    .ruled--3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .ruled--2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .parts ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .ruled--4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .steps li {
+        padding: 3.3rem 0 0;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .ruled--4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 0.8rem 0 1rem;
+    }
+
+    .navbar-collapse .nav-link {
+        min-height: 2.75rem;
+    }
+
+    .hero {
+        padding: calc(var(--fv-header-height) + 2.75rem) 0 4rem;
+    }
+
+    /* El texto ocupa todo el ancho: la fotografía se oscurece pareja. */
+    .hero--photo::after {
+        background: color-mix(in srgb, var(--deep-soft) 82%, transparent);
+    }
+
+    .hero-phones {
+        margin-top: 3rem;
+        margin-bottom: -7rem;
+    }
+
+    .device-stack {
+        max-width: 38rem;
+        margin: 3rem auto 0;
+    }
+
+    /* Cada pregunta con sus dos respuestas, una debajo de la otra. */
+    .board,
+    .board tbody,
+    .board tr,
+    .board tbody th,
+    .board tbody td {
+        display: block;
+        width: auto;
+    }
+
+    .board thead,
+    .board tbody .board-blank {
+        display: none;
+    }
+
+    .board tr {
+        overflow: hidden;
+        margin-bottom: 1rem;
+        border: 1px solid var(--fv-line);
+        border-radius: 0.9rem;
+        background: var(--fv-paper);
+    }
+
+    .board tbody th {
+        padding: 1.1rem 1.25rem 0.2rem;
+        border: 0;
+        font-size: 1.2rem;
+    }
+
+    .board tbody td {
+        padding: 0.8rem 1.25rem;
+        border: 0;
+    }
+
+    .board tbody td + td {
+        border-top: 1px solid var(--fv-line);
+        border-left: 0;
+    }
+
+    .board-product {
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+        margin-bottom: 0.2rem;
+        font-weight: 700;
+    }
+
+    .board-invite {
+        display: block;
+    }
+
+    .benefit + .benefit {
+        margin-top: 4rem;
+    }
+
+    .benefit .shot,
+    .benefit .phone-pair {
+        margin-top: 1.75rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .section-space {
+        padding: 4rem 0;
+    }
+
+    .hero {
+        padding: calc(var(--fv-header-height) + 1.9rem) 0 3.5rem;
+    }
+
+    .hero .btn,
+    .cta-band .btn,
+    .founder-callout .btn {
+        width: 100%;
+    }
+
+    .theme-terracore .hero--photo::before {
+        background-image: url("../assets/img/fondo-tajo-telefono.webp");
+    }
+
+    .theme-forvetra .hero--photo::before {
+        background-image: url("../assets/img/fondo-gimnasio-telefono.webp");
+    }
+
+    .phone {
+        border-width: 0.3rem;
+        border-radius: 1.2rem;
+    }
+
+    .phone img {
+        border-radius: 0.95rem;
+    }
+
+    .phone-label {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.4rem;
+        font-size: 0.85rem;
+    }
+
+    .product-top,
+    .product-body {
+        padding-inline: 1.25rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
