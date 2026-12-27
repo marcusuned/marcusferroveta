@@ -378,6 +378,7 @@
             background: var(--fv-canvas);
         }
         .project-card {
+            position: relative;
             display: flex;
             height: 100%;
             flex-direction: column;
@@ -385,6 +386,11 @@
             border: 1px solid rgba(22, 53, 91, 0.1);
             border-radius: 1rem;
             background: var(--fv-paper);
+            transition: transform 180ms ease, box-shadow 180ms ease;
+        }
+        .project-card:hover {
+            box-shadow: 0 16px 34px rgba(22, 53, 91, 0.09);
+            transform: translateY(-3px);
         }
         .project-topline {
             display: flex;
@@ -423,14 +429,9 @@
         .project-link:hover {
             color: var(--fv-copper);
         }
-        .project-icon {
-            display: grid;
-            width: 3.3rem;
-            height: 3.3rem;
-            place-items: center;
-            border-radius: 0.9rem;
-            background: rgba(217, 93, 30, 0.08);
-            color: var(--fv-copper);
+        .project-logo {
+            width: 3.5rem;
+            height: 3.5rem;
         }
         .about-section {
             background: var(--fv-paper);
@@ -588,8 +589,8 @@
                     <p class="hero-copy texto-justificado">Software web diseñado para ordenar producción, despachos e inventarios sin complicaciones innecesarias.</p>
                     <div class="hero-actions d-flex flex-column flex-sm-row gap-3">
                         <a class="btn btn-copper" href="https://app.terracore.ferroveta.com" target="_blank" rel="noopener noreferrer">
+                            <img class="me-2" src="assets/logos/terracore-isotipo.svg" alt="" width="22" height="22">
                             Ingresar a TerraCore
-                            <svg class="ms-2" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </a>
                         <a class="btn btn-outline-steel" href="mailto:marcusmora@ferroveta.com">Contactar por correo</a>
                         <a class="btn btn-outline-steel" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">
@@ -735,14 +736,12 @@
                 <div class="col-md-6">
                     <article class="project-card">
                         <div class="project-topline">
-                            <div class="project-icon" aria-hidden="true">
-                                <svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                            </div>
+                            <img class="project-logo" src="assets/logos/terracore-isotipo.svg" alt="" width="56" height="56">
                             <span class="project-tag">Gestión de agregados</span>
                         </div>
                         <h3>TerraCore</h3>
                         <p class="texto-justificado">Plataforma para tajos, canteras y plantas de agregados con producción e inventario, báscula y despachos, facturación electrónica, cuentas por cobrar y cumplimiento de la concesión.</p>
-                        <a class="project-link" href="https://app.terracore.ferroveta.com" target="_blank" rel="noopener noreferrer">
+                        <a class="project-link stretched-link" href="https://app.terracore.ferroveta.com" target="_blank" rel="noopener noreferrer">
                             Explorar TerraCore
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </a>
@@ -751,15 +750,13 @@
                 <div class="col-md-6">
                     <article class="project-card">
                         <div class="project-topline">
-                            <div class="project-icon" aria-hidden="true">
-                                <svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M12 3v4m0 10v4M3 12h4m10 0h4M5.64 5.64l2.83 2.83m7.06 7.06 2.83 2.83m0-12.72-2.83 2.83m-7.06 7.06-2.83 2.83" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/></svg>
-                            </div>
-                            <span class="project-tag">Entrenamiento</span>
+                            <img class="project-logo" src="assets/logos/forvetra-isotipo.svg" alt="" width="56" height="56">
+                            <span class="project-tag">Gestión de entrenamientos</span>
                         </div>
-                        <h3>Gestión de entrenamientos</h3>
+                        <h3>Forvetra</h3>
                         <p class="texto-justificado">Plataforma web para organizar entrenamientos físicos y crear rutinas, para que los entrenadores den seguimiento al progreso de sus atletas.</p>
-                        <a class="project-link" href="https://app.forvetra.ferroveta.com">
-                            Ingresar a la plataforma
+                        <a class="project-link stretched-link" href="https://app.forvetra.ferroveta.com">
+                            Ingresar a Forvetra
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </a>
                     </article>
@@ -814,7 +811,7 @@
             </div>
             <div class="col-md-auto d-flex flex-column flex-sm-row gap-3">
                 <a class="footer-link" href="mailto:marcusmora@ferroveta.com">marcusmora@ferroveta.com</a>
-                <a class="footer-link" href="https://app.terracore.ferroveta.com" target="_blank" rel="noopener noreferrer">TerraCore</a>
+                <a class="footer-link" href="https://app.terracore.ferroveta.com" target="_blank" rel="noopener noreferrer"><img class="me-1" src="assets/logos/terracore-isotipo.svg" alt="" width="18" height="18">TerraCore</a>
                 <a class="footer-link" href="/privacidad.html">Política de privacidad</a>
                 <a class="footer-link" href="/terminos.html">Términos y condiciones</a>
                 <a class="footer-link" href="https://wa.me/50687736304" target="_blank" rel="noopener noreferrer">

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="forvetraGrad" x1="80" y1="80" x2="432" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B8F838"/>
+      <stop offset="100%" stop-color="#1CE8B5"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0D131A"/>
+  <!-- Forged Shield / Peak Outline -->
+  <path d="M256 76L408 136V252C408 345 343 416 256 444C169 416 104 345 104 252V136L256 76Z" stroke="url(#forvetraGrad)" stroke-width="24" stroke-linejoin="round"/>
+  <!-- Athletic Pulse Line -->
+  <path d="M126 266H184L214 204L248 318L278 242H386" stroke="#B8F838" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Nutrition Leaf -->
+  <path d="M274 236C274 176 322 146 364 146C364 196 334 236 274 236Z" fill="url(#forvetraGrad)"/>
+  <path d="M274 236L342 168" stroke="#0D131A" stroke-width="10" stroke-linecap="round"/>
+</svg>
